@@ -1,0 +1,5 @@
+UP Birlesik is licensed under the Creative Commons Attribution-ShareAlike 3.0 Unported License
+(CC BY-SA 3.0): http://creativecommons.org/licenses/by-sa/3.0/
+
+It is a derivative work of UndeadPeople and MShockXotto+/UltimateCataclysm (all CC BY-SA 3.0, see CREDITS.txt).
+You may share and adapt it, with attribution, under the same license.

@@ -1,0 +1,7 @@
+UP Birlesik - credits
+- UndeadPeople tileset (base): https://github.com/Goodgulf-PL/UndeadPeopleTileset_Unpacked_New_Version  (CC BY-SA 3.0)
+- MShockXotto+ and UltimateCataclysm tilesets (gap fill): https://github.com/I-am-Erk/CDDA-Tilesets  (CC BY-SA 3.0)
+- Tileset merge method: https://github.com/ampersand55/cddamisc/wiki/Combine-tilesets
+- Some sprites (about 30 sheets of monsters, furniture, terrain, items, held-item layers) were generated with
+  Google Gemini / Nano Banana in the style of the base tileset, then cut and installed by script.
+  Other missing ids reuse a similar existing sprite.
